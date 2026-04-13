@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.Queueless" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#5C0D2E</item>
+        <item name="colorPrimaryVariant">#3E0820</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#FFF8F2</item>
+        <item name="colorOnSurface">#212121</item>
+        <item name="colorSurfaceVariant">#F5E9E4</item>
+        <item name="colorSecondary">#8B1E3F</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor" tools:targetApi="l">#3E0820</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="colorError">#B00020</item>
+        <item name="colorOnError">#FFFFFF</item>
+    </style>
+
+    <!-- Default theme applied to the app — forceDarkAllowed is INSIDE the style tag -->
+    <style name="Theme.Queueless" parent="Base.Theme.Queueless">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+</resources>

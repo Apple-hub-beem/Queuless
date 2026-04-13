@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#6B0000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="48dp"
+        android:paddingBottom="16dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOTIFICATIONS"
+            android:textSize="11sp"
+            android:textColor="#FFAAAA"
+            android:letterSpacing="0.12" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alerts"
+            android:textSize="30sp"
+            android:textColor="#FFFFFF"
+            android:fontFamily="sans-serif-black"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="No alerts yet 🔔\nJoin a queue to get started!"
+        android:textSize="16sp"
+        android:textColor="#FFAAAA"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAlerts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingHorizontal="12dp"
+        android:paddingTop="4dp"
+        android:clipToPadding="false" />
+
+
+    <!-- Bottom Nav -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:background="#4A0000">
+
+        <LinearLayout
+            android:id="@+id/llNavHome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:alpha="0.5">
+            <View
+                android:layout_width="28dp"
+                android:layout_height="3dp"
+                android:background="@android:color/transparent"
+                android:layout_gravity="center"
+                android:layout_marginBottom="6dp" />
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_home"
+                android:layout_gravity="center" />
+            <TextView
+                android:id="@+id/tvHome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:layout_marginTop="3dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/llNavMyQueue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:alpha="0.5">
+            <View
+                android:layout_width="28dp"
+                android:layout_height="3dp"
+                android:background="@android:color/transparent"
+                android:layout_gravity="center"
+                android:layout_marginBottom="6dp" />
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_myqueue"
+                android:layout_gravity="center" />
+            <TextView
+                android:id="@+id/tvMyQueue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Queue"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:layout_marginTop="3dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/llNavAlerts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+            <View
+                android:layout_width="28dp"
+                android:layout_height="3dp"
+                android:background="#FFFFFF"
+                android:layout_gravity="center"
+                android:layout_marginBottom="6dp" />
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_alerts"
+                android:layout_gravity="center" />
+            <TextView
+                android:id="@+id/tvAlerts"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alerts"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:layout_marginTop="3dp"
+                android:layout_gravity="center"
+                android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/llNavProfile"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:alpha="0.5">
+            <View
+                android:layout_width="28dp"
+                android:layout_height="3dp"
+                android:background="@android:color/transparent"
+                android:layout_gravity="center"
+                android:layout_marginBottom="6dp" />
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_profile"
+                android:layout_gravity="center" />
+            <TextView
+                android:id="@+id/tvProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profile"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:layout_marginTop="3dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

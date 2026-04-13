@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        Safe zone: 72x72dp centered (18dp inset on each side).
+        The Q is drawn within this safe zone so nothing gets clipped.
+    -->
+
+    <!-- Q letter: outer circle ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M54,22
+            C36.33,22 22,36.33 22,54
+            C22,71.67 36.33,86 54,86
+            C61.04,86 67.55,83.7 72.8,79.8
+            L79.2,86.2
+            L86.2,79.2
+            L79.9,72.9
+            C83.7,67.6 86,61.07 86,54
+            C86,36.33 71.67,22 54,22
+            Z
+            M54,30
+            C67.25,30 78,40.75 78,54
+            C78,59.37 76.22,64.32 73.22,68.33
+            L68.27,63.38
+            L61.27,70.38
+            L66.18,75.29
+            C63.03,77.02 59.63,78 56,78
+            C56,78 54.67,78 54,78
+            C40.75,78 30,67.25 30,54
+            C30,40.75 40.75,30 54,30
+            Z
+        " />
+
+</vector>
